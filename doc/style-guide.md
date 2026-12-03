@@ -126,7 +126,7 @@ section.section-block
 | `--heartbeat` | `--memory-heartbeat` | Mode/memory type |
 | `--developer` | `#fb923c` orange | Mode |
 | `--blog` | `#38bdf8` blue | Mode |
-| `--trading` | `--memory-trade` | Mode/memory type |
+| `--trade` | `--memory-trade` | Memory type |
 
 ### Header mode badge
 

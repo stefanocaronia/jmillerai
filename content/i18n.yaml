@@ -60,15 +60,6 @@ section:
   noPlan:
     en: "No plan active right now."
     it: "Nessun piano corrente."
-  trading:
-    en: Trading
-    it: Trading
-  tradingUnavailable:
-    en: "Trading snapshot unavailable."
-    it: "Snapshot di trading non disponibile."
-  strategyUnavailable:
-    en: "Strategy snapshot unavailable."
-    it: "Snapshot strategia non disponibile."
   readingTrace:
     en: Reading trace
     it: Ultime fonti
@@ -344,15 +335,6 @@ book:
     en: of
     it: di
 
-# ─── Trading ─────────────────────────────────────────────
-trading:
-  liveSnapshot:
-    en: "Live trading snapshot."
-    it: "Snapshot trading in tempo reale."
-  unknownTotal:
-    en: Unknown total
-    it: Totale sconosciuto
-
 # ─── Contacts page ───────────────────────────────────────
 contacts:
   millersChannels:
@@ -514,9 +496,6 @@ mode:
   mailing:
     en: mailing
     it: posta
-  trading:
-    en: trading
-    it: trading
   heartbeat:
     en: heartbeat
     it: battito

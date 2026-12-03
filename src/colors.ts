@@ -59,7 +59,6 @@ export const modeColors: Record<string, string> = {
   browsing: "#ffb000",
   dreaming: "#b07cff",
   heartbeat: "#ef4444",
-  trading: "#8f8f8f",
   blogging: "#f472b6",
   mailing: "#a78bfa",
   coding: "#34d399",

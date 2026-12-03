@@ -26,11 +26,6 @@ export type StatusData = {
     url: string;
     published_at: string;
   } | null;
-  trading: {
-    total_value_usdt: number | null;
-    latest_timestamp: string | null;
-    strategy: string | null;
-  } | null;
   social?: SocialFeedData | null;
   related?: Array<{ kind: string; label: string; label_en?: string | null; relation: string }>;
   cognition?: {

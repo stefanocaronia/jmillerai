@@ -1036,8 +1036,7 @@ a:hover {
   color: color-mix(in srgb, var(--memory-belief) 78%, white 22%);
 }
 
-.kind-badge--trade,
-.kind-badge--trading {
+.kind-badge--trade {
   border-color: var(--memory-trade);
   color: var(--memory-trade);
 }

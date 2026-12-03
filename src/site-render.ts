@@ -357,38 +357,6 @@ function renderCurrentPlan(plan: FeedState<PlanData>): string {
   `;
 }
 
-function renderTrading(status: FeedState<StatusData>): string {
-  if (!status.data || !status.data.trading) {
-    return `
-      <section class="section-block">
-        <div class="section-line">
-          <span class="section-name">${escapeHtml(t("section.trading"))}</span>
-        </div>
-        <p class="muted-copy">${escapeHtml(t("section.tradingUnavailable"))}</p>
-      </section>
-    `;
-  }
-
-  const trading = status.data.trading;
-  const total = trading.total_value_usdt !== null
-    ? `${trading.total_value_usdt.toFixed(2)} USDT`
-    : t("trading.unknownTotal");
-  const timestamp = trading.latest_timestamp ?? status.data.generated_at;
-  const strategy = trading.strategy ?? t("section.strategyUnavailable");
-
-  return `
-    <section class="section-block">
-      <div class="section-line">
-        <span class="section-name">${escapeHtml(t("section.trading"))}</span>
-        <span class="section-meta">${escapeHtml(formatDate(timestamp))}</span>
-      </div>
-      <p class="muted-copy">${escapeHtml(t("trading.liveSnapshot"))}</p>
-      <h2>${escapeHtml(total)}</h2>
-      <p class="body-copy">${escapeHtml(strategy)}</p>
-    </section>
-  `;
-}
-
 function renderReadingTrace(feed: FeedState<ReadingFeedData>, limit = 6): string {
   if (!feed.data) {
     return `
@@ -1189,8 +1157,6 @@ function renderSurfacePage(state: AppState): string {
     ${renderWritingArchive(state.projectsFeed)}
     ${renderBlog(state.signalsFeed, state.dreamsFeed)}
     ${renderSocialFeed(state.socialFeed)}
-    ${/* Trading disattivato sulla pagina surface; lasciato commentato per poterlo riattivare facilmente.
-    renderTrading(state.status) */""}
   `;
 }
 
