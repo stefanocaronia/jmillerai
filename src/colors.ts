@@ -24,7 +24,6 @@ export const memoryTypeColors: Record<string, string> = {
   heartbeat: "#ef4444",
   belief: "#362c91",
   research: "#2dd4bf",
-  trade: "#9a9a9a",
   summary: "#f9a8d4",
 };
 

@@ -535,9 +535,6 @@ node:
   belief:
     en: Belief
     it: Convinzione
-  trade:
-    en: Trade
-    it: Trading
   summary:
     en: Summary
     it: Sommario
@@ -717,9 +714,6 @@ memoryType:
   belief:
     en: belief
     it: convinzione
-  trade:
-    en: trade
-    it: trading
   summary:
     en: summary
     it: sommario

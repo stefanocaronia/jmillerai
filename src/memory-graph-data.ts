@@ -129,7 +129,6 @@ export function getMemoryGraphLegend(): MemoryGraphLegendItem[] {
     { key: "mail", label: t("node.mail"), color: memoryTypeColors.mail },
     { key: "social", label: t("node.social"), color: memoryTypeColors.social },
     { key: "belief", label: t("node.belief"), color: memoryTypeColors.belief },
-    { key: "trade", label: t("node.trade"), color: memoryTypeColors.trade },
     { key: "summary", label: t("node.summary"), color: memoryTypeColors.summary },
     { key: "contact", label: t("node.contact"), color: kindColors.friend },
     { key: "book", label: t("node.book"), color: kindColors.book },
